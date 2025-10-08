@@ -1,0 +1,111 @@
+,song,singer,album,genre,rev_key,bpm,min,sec,total,views
+0,Hey Mama,Bebe Rexha,Listen,EDM,A Major,86,3,13,194,157571894
+1,Animals,Maroon 5,Singles,Rock,E Minor,190,3,51,194,844795738
+2,Attention,Charlie Puth,Singles,Pop,Eb Minor,100,3,31,194,1426114585
+3,Bad Guy,Billie Eilish,"When We All Fall Asleep, Where Do We Go?",Pop,G Major,135,3,14,194,1219237243
+4,Blinding Lights,The Weeknd,Singles,R&B,C# Major,171,3,22,194,719611827
+5,24K Magic,Bruno Mars,24K Magic,Pop,C# Major,107,3,46,194,1552455182
+6,Leave the Door Open,Bruno Mars,An Evening with Silk Sonic,R&B,F Major,148,4,2,202,625259825
+7,Cake by the Ocean,DNCE,Singles,Pop,E Minor,119,3,39,194,476788663
+8,I Warned Myself,Charlie Puth,Singles,Pop,Bb Minor,92,2,40,211,31791795
+9,Left and Right,Charlie Puth,Charlie,Pop,D Major,101,2,32,211,277139625
+10,Light Switch,Charlie Puth,Charlie,Pop,F# Major,184,3,8,194,125305328
+11,That's Hilarious,Charlie Puth,Charlie,Pop,F# Major,108,2,25,211,24437029
+12,Death of a Bachelor,Brendon Urie,Death of a Bachelor,Rock,C Major,139,3,24,194,164088237
+13,Done for Me,Charlie Puth,Voicenotes,Pop,F# Minor,112,3,0,194,119550996
+14,Emperors New Clothes,Brendon Urie,Death of a Bachelor,Rock,C Major,131,7,30,219,295610256
+15,2002,Anne Marie,Speak Your Mind,EDM,C# Minor,96,3,7,194,719343749
+16,Girlfriend,Charlie Puth,Singles,Pop,C# Major,98,2,57,211,20360949
+17,Heat Waves,Glass Animals,Dreamland,Pop,B Major,81,3,59,194,456560024
+18,Godzilla,Eminem,Music to Be Murdered By,Rap,Bb Minor,166,3,31,194,100374351
+19,The Greatest Show,Brendon Urie,The Greatest Showman,Rock,C Major,182,3,13,194,38676917
+20,Havana,Camila Cabello,Camila,Latin Pop,D Minor,98,3,40,194,1920174707
+21,Hey Look Ma I Made It,Brendon Urie,Pray for the Wicked,Pop,F Major,108,2,50,211,74309708
+22,High Hopes,Brendon Urie,Pray for the Wicked,Pop,F Major,164,3,11,194,707706653
+23,How Long,Charlie Puth,Singles,Rock,C# Minor,110,3,18,194,671536493
+24,"F*ck, I'm Lonely",Lauv,13 Reasons Why (Season 3),Pop,A Major,95,3,19,194,50165427
+25,I'm So Tired,Lauv,I Met You When I Was 18 (The Playlist),Pop,B Major,102,2,43,211,29182399
+26,Bad Liar,Imagine Dragons,Origins,Indie,Eb Major,178,4,21,202,411452616
+27,Believer,Imagine Dragons,Evolve,Rock,Bb Minor,125,3,24,194,2348361178
+28,Enemy,Imagine Dragons,Mercury - Acts 1 & 2,Indie,B Minor,77,2,53,211,285347005
+29,Thunder,Imagine Dragons,Evolve,Pop,C Major,168,3,7,194,1919399614
+30,In the Name of Love,Bebe Rexha,Singles,Pop,E Minor,134,3,16,194,732331059
+31,Into the Unknown,Brendon Urie,Frozen 2,Rock,C# Major,117,3,9,194,87146581
+32,All Time Low,Jon Bellion,The Human Condition,Pop,C Major,90,3,38,194,201686452
+33,Mirrors,Justin Timberlake,The 20/20 Experience,Pop,F Minor,77,8,4,160,1091798146
+34,Harleys in Hawaii,Katy Perry,Smile,Pop,Bb Minor,140,3,6,194,103948278
+35,I Like Me Better,Lauv,I Met You When I Was 18 (The Playlist),Pop,A Major,92,3,17,194,346131049
+36,Familiar,Liam Payne,LP1,Pop,A Major,93,3,17,194,136892881
+37,Montero (Call Me by Your Name),Lil Nas X,Montero,Pop,Ab Minor,100,2,7,211,512773713
+38,Lose Yourself,Eminem,8 Miles: Music from and Inspired by the Motion Picture,Rap,D Major,171,5,21,226,126100101
+39,Uptown Funk,Bruno Mars,24K Magic,R&B,C Major,115,4,30,202,4785984304
+40,Miss Jackson,Brendon Urie,"Too Weird to Live, Too Rare to Die!",Rock,D Major,82,3,12,194,99920591
+41,Never Say Never,Justin Bieber,My Worlds: The Collection,Pop,D Major,97,3,48,194,1107501858
+42,No Tears Left to Cry,Ariana Grande,Sweetener,Pop,C Major,122,3,26,194,1127370983
+43,Positions,Ariana Grande,Positions,Pop,C Major,144,2,52,211,472812795
+44,Pray for Me,The Weeknd,Black Panther,R&B,D Major,101,3,31,194,236386943
+45,Radioactive,Imagine Dragons,Night Visions,Rock,Bb Minor,125,4,11,202,1419150596
+46,Roaring 20s,Brendon Urie,Pray for the Wicked,Rock,C# Minor,83,3,7,194,22427135
+47,Say Amen,Brendon Urie,Pray for the Wicked,Pop,F# Minor,168,3,9,194,53276325
+48,See You Again,Charlie Puth,Fast and Furious 7,Pop,Bb Major,80,3,50,194,5736702043
+49,Senorita,Camila Cabello,Singles,Latin Pop,A Minor,117,3,11,194,1469882556
+50,Starboy,The Weeknd,Starboy,R&B,G Major,186,3,50,194,2146551656
+51,Finesse,Bruno Mars,24K Magic,Pop,F Minor,105,3,11,194,29173130
+52,Taste the Feeling,Avicci,Singles,Pop,F# Major,90,3,11,194,42909293
+53,That's What I Like,Bruno Mars,24K Magic,Pop,C# Major,134,3,27,194,2089396304
+54,There for You,Troye Sivan,The Martin Garrix Collection,EDM,F# Minor,106,3,42,194,350784814
+55,This is Gospel,Brendon Urie,"Too Weird to Live, Too Rare to Die!",Rock,G Major,156,3,7,194,218161073
+56,Treat You Better,Shawn Mendes,Illuminate,Pop,Bb Minor,111,3,8,194,2307276712
+57,Unstoppable,Sia,This is Acting,Pop,A Major,174,3,38,194,167339144
+58,Victorious,Brendon Urie,Death of a Bachelor,Rock,Ab Major,110,2,59,211,79102405
+59,The Way I Am,Charlie Puth,Voicenotes,Pop,Bb Minor,115,3,6,194,63778360
+60,We Don't Talk Anymore,Charlie Puth,Nine Track Mind,Pop,C# Minor,100,3,38,194,2912052423
+61,X,Jonas Brothers,Singles,Reggaeton,E Minor,118,3,5,194,42300925
+62,Worth It,Fifth Harmony,Reflection,Pop,Ab Major,100,3,45,194,2137275667
+63,Go Down Deh,Sean Paul,10,Reggaeton,D Major,90,2,35,211,1504363
+64,Talk,Khalid,Free Spirit,R&B,C Major,136,3,17,194,308624011
+65,Eastside,Khalid,Friends Keep Secrets,Pop,F# Minor,90,2,51,211,627442096
+66,Down,Marian Hill,ACT ONE,Pop,C Minor,113,3,18,194,70495003
+67,Don't Start Now,Dua Lipa,Future Nostalgia,Pop,B Minor,124,3,3,194,631585533
+68,New Rules,Dua Lipa,Dua Lipa,Pop,A Minor,116,3,29,194,2787436410
+69,Without Me,Halsey,Singles,Pop,F# Major,136,3,22,194,708112251
+70,There's Nothing Holdin' Me Back,Shawn Mendes,Illuminate,Pop,D Major,122,3,19,194,1158304578
+71,Sucker,Jonas Brothers,Music from Chasing Happiness,Pop,C# Minor,138,3,1,194,353472597
+72,Mad Love,Sean Paul,Singles,Pop,C Minor,198,2,50,211,308925352
+73,Girls Like You,Maroon 5,Red Pill Blues,Pop,C Major,60,3,35,194,3354540569
+74,Sugar,Maroon 5,V,Pop,C# Major,120,3,55,194,3800358479
+75,Friends,Anne Marie,Singles,Pop,A Minor,95,3,23,194,988914203
+76,Let Me,Zayn,Icarus Falls,Pop,A Major,168,3,5,194,202474391
+77,Get Low,Liam Payne,Singles,Electronic,C# Major,108,3,25,194,72099176
+78,Mockingbird,Eminem,Encore,Rap,C Major,84,4,11,202,689322632
+79,Company,Justin Bieber,Purpose,Pop,E Minor,95,3,28,194,651789282
+80,Panda,Desiigner,Singles,Rap,Bb Minor,145,4,8,202,525230040
+81,Bones,Imagine Dragons,Mercury - Acts 1 & 2,Rock,F Minor,114,2,45,211,120058530
+82,Sharks,Imagine Dragons,Mercury - Acts 1 & 2,Rock,Bb Minor,124,3,11,194,55608388
+83,Walls Could Talk,Halsey,Hopeless Fountain Kingdom,Pop,C# Major,95,1,42,231,22410279
+84,Genius,Sia,LSD,Pop,B Minor,159,3,33,194,328245785
+85,STAY,Justin Bieber,Singles,Pop,C# Major,170,2,22,211,661301115
+86,Without Me,Eminem,The Eminem Show,Rap,G Major,112,4,50,202,1561271038
+87,My Oh My,Camila Cabello,Romance,Pop,Ab Major,105,2,51,211,110060542
+88,Levitating,Dua Lipa,Future Nostalgia,Pop,F# Minor,103,3,23,194,662429913
+89,What Do You Mean?,Justin Bieber,Purpose,Pop,F Minor,125,3,26,194,2215673470
+90,The Real Slim Shady,Eminem,The Marshall Mathers LP,Rap,F Minor,105,4,44,202,763564961
+91,"Thank U, Next",Ariana Grande,"thank u, next",Pop,C# Major,107,3,27,194,746869102
+92,Hymn for the Weekend,Coldplay,A Head Full of Dreams,Indie,C Minor,90,4,18,202,1808684527
+93,Rap God,Eminem,The Marshall Mathers LP 2,Rap,G Major,148,6,4,242,1314314619
+94,Beauty and a Beat,Justin Bieber,Believe,EDM,C Major,128,3,48,194,1022992144
+95,I Kissed A Girl,Katy Perry,One of the Boys,Rock,F Major,130,3,0,194,260808446
+96,Break My Heart,Dua Lipa,Future Nostalgia,Pop,E Minor,113,3,42,194,530740305
+97,Physical,Dua Lipa,Future Nostalgia,Pop,C Major,147,3,14,194,395938565
+98,ME!,Brendon Urie,Lover,Pop,C Major,182,3,13,194,397031368
+99,House of Memories,Brendon Urie,Death of a Bachelor,Rock,B Minor,110,3,29,194,55875669
+100,Strip that Down,Liam Payne,Singles,Pop,F# Major,106,3,25,194,368563141
+101,I'm the One,Justin Bieber,Greatful,Pop,G Major,81,4,49,202,1692728876
+102,No Brainers,Justin Bieber,Father of Asahd,Rap,C Major,136,4,20,202,339880901
+103,The Lazy Song,Bruno Mars,Doo-Wops & Hooligans,Reggaeton,Ab Minor,178,3,9,194,2466114280
+104,Stereo Hearts,Maroon 5,The Papercut Chronicles II,Pop,A Major,90,3,31,194,674347094
+105,From The D 2 The LBC,Eminem,Curtain Call 2,Rap,Ab Major,89,3,44,194,66623690
+106,Rockabye,Anne Marie,Speak Your Mind,Pop,A Minor,102,4,11,202,2749889446
+107,Cheap Thrills,Sia,This I Acting,Pop,F# Minor,90,3,32,194,824568995
+108,Venom,Eminem,Kamikaze,Rap,Bb Major,102,2,43,211,743402202
+109,Under The Influence,Chris Brown,Indigo,R&B,A Minor,117,3,5,194,120009550
